@@ -51,8 +51,8 @@ int SPILL_THRESHOLD = BALLS_PER_BUCKET + EXTRA_BUCKET_CAPACITY;
 #define BREAK_TIES_PREFERENTIALLY      (0)
 
 //Experiment Size
-#define BILLION_TRIES             (10*1000)
-#define HUNDRED_MILLION_TRIES     (1000)
+#define BILLION_TRIES             (1000)
+#define HUNDRED_MILLION_TRIES     (100)
 
 //Types
 typedef unsigned int uns;

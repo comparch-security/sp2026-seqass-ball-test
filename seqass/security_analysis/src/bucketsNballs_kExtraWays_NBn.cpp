@@ -65,8 +65,8 @@ int SPILL_THRESHOLD = BASE_WAYS_PER_SKEW + EXTRA_BUCKET_CAPACITY;
 // #define DECAY_TRACE
 
 //Experiment Size
-#define BILLION_TRIES             (10*1000)
-#define HUNDRED_MILLION_TRIES     (1000)
+#define BILLION_TRIES             (1000)
+#define HUNDRED_MILLION_TRIES     (100)
 
 //Types
 typedef unsigned int uns;

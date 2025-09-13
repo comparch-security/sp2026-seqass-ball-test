@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 import csv
 
 base_dir = "./raw_results"
-ballcount_dirs = [f"BallCount{i}" for i in range(1, 31)]
+ballcount_dirs = [f"BallCount{bc_k}" for bc_k in [2, 5, 10, 20, 30, 40, 50, 60, 80, 100, 110]]
 
 ts1_pattern = re.compile(r"Target 1 Spill Count:\s+(\d+)")
 ts2_pattern = re.compile(r"Target 2 Spill Count:\s+(\d+)")
@@ -98,7 +98,7 @@ for idx, bc_dir in enumerate(ballcount_dirs, 1):
     yr = sum(1 for tr in tr_list if tr > 0) / len(ts_list)
     ysr = sum(1 for ts, tr in zip(ts_list, tr_list) if ts > 0 or tr > 0) / len(ts_list)
 
-    x = idx * 10000
+    x = int(bc_dir.replace("BallCount", "")) * 1000
 
     x_vals.append(x)
     y_vals.append(ya)

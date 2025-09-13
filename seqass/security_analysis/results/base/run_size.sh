@@ -9,12 +9,11 @@ function wait_for_available_slot {
     done
 }
 
-echo "Running Buckets & Balls Simulation for WaysPerSkew=8 (1 to 30 Billion Balls)"
-for NUM_BILLION_BALLS_PER_EXP in {1..10}; do
+for NUM_BILLION_BALLS_PER_EXP in 2 5 10 20 30 40 50 60 80 100 110; do
     NUM_BALL_DIR="BallCount${NUM_BILLION_BALLS_PER_EXP}"
     OUTDIR="raw_results/${NUM_BALL_DIR}"
 
-    echo ">> [${NUM_BALL_DIR}] Throwing $((NUM_BILLION_BALLS_PER_EXP * NUM_EXP)) Billion Balls"
+    echo ">> [${NUM_BALL_DIR}] Throwing Balls"
 
     mkdir -p "$OUTDIR"
     rm -rf "$OUTDIR"/*
